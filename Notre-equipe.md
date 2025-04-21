@@ -20,6 +20,7 @@ Test de l'application<br/>
 ## Auto-critique du projet 
 Plusieurs points sont a signaler en terme de critique: <br/>
 Un projet un peu trop ambitieux pour le temps imparti.<br/>
+Pas assez de réflexion sur le design UI et UX 
 
 
 
