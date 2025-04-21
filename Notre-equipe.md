@@ -1,4 +1,4 @@
-# Etienne Arnoult
+# Etienne Arnould
 
 # Jean Came Poulard 
 
