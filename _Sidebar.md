@@ -2,3 +2,4 @@
 # [Environnement](https://github.com/pjeancame/8INF865H2025_JCP_EA/wiki/Via-Solis-environnement-de-test)
 # [Avancement](https://github.com/pjeancame/8INF865H2025_JCP_EA/wiki/Avancement)
 # [Modification](https://github.com/pjeancame/8INF865H2025_JCP_EA/wiki/Modification)
+# [Note Equipe] (https://github.com/pjeancame/8INF865H2025_JCP_EA/wiki/Notre-equipe)
